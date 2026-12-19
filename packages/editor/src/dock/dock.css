@@ -398,7 +398,7 @@ body.dock-dragging .dock-tab {
 @keyframes dock-body-in {
     from {
         opacity: 0;
-        transform: translate3d(0, 4px, 0);
+        transform: translate3d(var(--dock-enter-x, 0px), var(--dock-enter-y, 4px), 0);
     }
 }
 
@@ -1682,4 +1682,25 @@ body.dock-dragging {
 .dock-side-restore:focus-visible {
     background: var(--surface-hover, rgba(128, 128, 128, 0.14));
     color: var(--text-primary, #e8eaed);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .dock-tabs > .dock-tab.is-active .dock-tab-icon {
+        animation: dock-tab-icon-in calc(210ms * var(--g-motion)) cubic-bezier(.22,1,.36,1) backwards;
+    }
+    .dock-tabs > .dock-tab.is-active::after {
+        content: '';
+        position: absolute;
+        inset: auto 0 0;
+        height: 2px;
+        pointer-events: none;
+        background: var(--g-accent);
+        animation: dock-indicator-in calc(210ms * var(--g-motion)) ease-out backwards;
+    }
+    .dock-tabs > .dock-tab.is-active:not(.is-springing) { box-shadow: none; }
+}
+@keyframes dock-tab-icon-in { from { transform: translateY(3px); opacity: .35; } }
+@keyframes dock-indicator-in { from { transform: scaleX(.2); opacity: .25; } }
+@media (prefers-reduced-motion: reduce) {
+    .dock-content .dock-body { animation-duration: 0s; }
 }

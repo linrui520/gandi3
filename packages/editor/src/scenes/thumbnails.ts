@@ -86,7 +86,7 @@ const install = (): void => {
             if (currentSceneId() === to) {
                 captureInto(to);
             }
-        }, SETTLE_MS);
+        }, Math.max(SETTLE_MS, Math.min(2000, Number(vm.getGandiConfigProperty?.('sceneTransition')?.ms) || 0) + 80));
     });
     // 停下来的那一刻是最像「这个场景长什么样」的画面。切换会先发一次 STOP（旧线程
     // 全清），那一帧多半是空白的，交给上面那个延时抓。

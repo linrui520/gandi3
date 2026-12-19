@@ -1064,6 +1064,11 @@ class SceneManager {
             // 变量表的自愈：协同的远程操作、广播回收、编译期补建变量这几条路径只改前台那张表
             // 而且不发变量事件。趁前台还没换，先把每个场景的舞台表对齐一次。
             this.syncStageVariables();
+            if (sceneChanged && fromScene && (source === 'editor' || source === 'script')) {
+                this._beginTransition();
+            } else if (runtime.renderer && runtime.renderer.cancelSceneTransition) {
+                runtime.renderer.cancelSceneTransition();
+            }
             if (sceneChanged) {
                 // 目标场景可能正在后台跑着。切换的语义是「把游戏传送过去、那个场景从头开始」，
                 // 所以先把它停掉收回休眠，再照常走一遍进场流程——不论它之前在不在场上，结果都一样。
@@ -1234,7 +1239,10 @@ class SceneManager {
         if (scene.state !== 'live') this._enter(scene);
         scene.paused = false;
         this._recountLive();
-        if (!background) this._showScene(scene);
+        if (!background) {
+            if (scene.id !== this.currentId) this._beginTransition();
+            this._showScene(scene);
+        }
         if (opts.fireHats !== false) this._fireStartHats(scene.id, {greenFlag: Boolean(opts.greenFlag)});
         // 进场改了 list() 看到的东西（这个场景的 target 从 scene.targets 换成了在场的那一批，
         // 换前台还改了 isCurrent），只发 SCENE_STATE_UPDATE 的话认 SCENES_UPDATE 的面板会一直是旧的
@@ -1323,12 +1331,21 @@ class SceneManager {
     showScene (idOrName) {
         const scene = this.get(idOrName);
         if (!scene || scene.state !== 'live' || scene.id === this.currentId) return false;
+        this._beginTransition();
         this._showScene(scene);
         // 前台变了就等于 list() 里的 isCurrent 变了，顶栏那个胶囊认的是 SCENES_UPDATE。
         // switchTo 自己在末尾发，所以只在这个公开动词里发，不放进 _showScene，免得发两次。
         this._emitScenesUpdate();
         this._emitSceneStateUpdate();
         return true;
+    }
+
+    _beginTransition () {
+        const {renderer, gandi} = this.runtime;
+        if (!renderer || !renderer.beginSceneTransition) return;
+        const config = gandi && gandi.configs && gandi.configs.sceneTransition;
+        if (config && config.kind !== 'none') renderer.beginSceneTransition(config);
+        else if (renderer.cancelSceneTransition) renderer.cancelSceneTransition();
     }
 
     /**

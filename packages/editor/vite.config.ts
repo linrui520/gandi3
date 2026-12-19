@@ -332,7 +332,7 @@ export const createEditorViteConfig = (options: EditorViteOptions = {}) => defin
         },
         build: {
             target: 'es2020',
-            sourcemap: true,
+            sourcemap: process.env.GANDI_NO_SOURCEMAPS !== '1',
             outDir: resolvedOutDir,
             ...(options.outDir && mode !== 'embed' ? {emptyOutDir: true} : {}),
             // runner.html：AI 的后台舞台（同源 iframe 里的一台独立 VM），见 src/runner/main.ts

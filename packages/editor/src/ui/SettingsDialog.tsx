@@ -363,7 +363,7 @@ const SettingsDialog: React.FC<{onClose: () => void; initialSection?: Section}> 
                         ))}
                     </div>
 
-                    <div className="settings-pane" ref={setPaneEl}>
+                    <div className={searching ? 'settings-pane is-searching' : 'settings-pane'} ref={setPaneEl}>
                         {nothingFound ? <p className="settings-search-empty">{t('没有找到相关的设置')}</p> : null}
                         {showing('general') ? (
                             <div data-settings-section="general">

@@ -10,6 +10,7 @@ import type {RigPageApi} from '@/engine/types';
 import {Dock} from '@/engine/pages/fx/Dock';
 import {Num, Row, Sec} from '@/engine/pages/fx/parts';
 import {addClip, docFor, duplicateClip, lib, removeClip, renameClip, updateClip, type AnimDoc, type Clip, type Ease, type Frame, type LoopMode, type Track} from './model';
+import {motionPresets, PRESET_BEATS, type MotionPreset} from './motionPresets';
 import {Preview} from './Preview';
 import {FramePicker, TrackPicker} from './Pickers';
 import {popRect, type PopRect} from '@/ui/AnchorPop';
@@ -123,6 +124,26 @@ export const ClipMode: React.FC<{
         setFrame(0);
         setRenaming(name);
     };
+    const baseCostume = frames[frameNow]?.costume || api.costume || api.frames[0];
+    const createPreset = (preset: MotionPreset): void => {
+        if (readOnly || !baseCostume) return;
+        const name = uniqueName(t(preset.label), names);
+        addClip(target, objectId, name, {[v]: [{costume: baseCostume, d: PRESET_BEATS}]}, {
+            fps: preset.fps, loop: preset.loop, tracks: structuredClone(preset.tracks)
+        });
+        setClipName(name);
+        setFrame(0);
+        setBeat(null);
+        setKeySel(null);
+        setPlayBeat(0);
+        setPlaying(!window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    };
+    const presetMenu = (): ContextMenuItem[] => motionPresets.map((preset, index) => ({
+        label: t(preset.label),
+        border: index > 0 && motionPresets[index - 1].loop !== preset.loop,
+        hint: preset.loop === 'loop' ? t('循环') : t('播放一次'),
+        onClick: () => createPreset(preset)
+    }));
     const select = (i: number): void => {
         setPlaying(false);
         setFrame(i);
@@ -144,12 +165,19 @@ export const ClipMode: React.FC<{
                             const r = e.currentTarget.getBoundingClientRect();
                             openMenu({x: r.left, y: r.bottom + 4}, [
                                 {label: t('新建片段'), onClick: newClip},
+                                {label: t('动作预设'), disabled: !baseCostume, children: presetMenu()},
                                 {label: t('从精灵图导入…'), border: true, onClick: () => onImport('sheet', names => names[0] && setClipName(names[0]))},
                                 {label: t('从 Aseprite 导入…'), onClick: () => onImport('aseprite', names => names[0] && setClipName(names[0]))},
                                 {label: t('从 GIF 导入…'), onClick: () => onImport('gif', names => names[0] && setClipName(names[0]))}
                             ]);
                         }}><LuPlus size={14} /></button>
                 </div>
+                <button type="button" className="anim-preset-open" disabled={readOnly || !baseCostume}
+                    title={t('用当前造型新建可编辑的动画片段')}
+                    onClick={e => {
+                        const r = e.currentTarget.getBoundingClientRect();
+                        openMenu({x: r.left, y: r.bottom + 4}, presetMenu());
+                    }}><LuFilm size={14} />{t('动作预设')}<span>▾</span></button>
                 <div className="fx-list">
                     <div className="fx-group">
                         {doc.clips.length === 0 ? <div className="anim-list-empty">{t('暂无片段')}</div> : null}

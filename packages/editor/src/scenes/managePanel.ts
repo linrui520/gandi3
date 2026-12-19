@@ -21,7 +21,7 @@ import {panelId} from '@/panels/registry';
  * 初值按「一行三张卡片」给：卡片 132 宽，三张加间距和内边距约 448。不给大 ——
  * 大多数作品只有两三个场景，开出来半扇是空的又是同一个毛病。
  */
-const FIRST_TIME = {width: 448, height: 300};
+const FIRST_TIME = {width: 468, height: 352};
 
 /**
  * 把场景面板拿到眼前来：没开就开，开着就调到前面。

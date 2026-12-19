@@ -97,7 +97,7 @@ export const onWindowMaximizedChanged = (handler: (maximized: boolean) => void):
 export const isWindowMaximized = (): boolean => isMax;
 
 export const installWindowChrome = (): void => {
-    if (!isTauri() || document.querySelector('.gandi-win-chrome')) return;
+    if (!isTauri() || /Macintosh/i.test(navigator.userAgent) || document.querySelector('.gandi-win-chrome')) return;
 
     const appWindow = getCurrentWindow();
     document.documentElement.dataset.desktopFrameless = '';

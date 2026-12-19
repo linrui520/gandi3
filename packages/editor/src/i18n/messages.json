@@ -95,7 +95,7 @@
     "src/blocks/CustomBlockDialog.tsx:912"
   ],
   "+{sharedCount} 跨场景": [
-    "src/scenes/ScenesPanel.tsx:352"
+    "src/scenes/ScenesPanel.tsx:353"
   ],
   ".sf2 / .sf3 / .dls，保存在本机": [
     "src/sound2/ui/SoundfontDialog.tsx:310"
@@ -1253,8 +1253,8 @@
     "src/library/bits.tsx:166"
   ],
   "{n} 帧": [
-    "src/animation/ClipMode.tsx:201",
-    "src/animation/ClipMode.tsx:352",
+    "src/animation/ClipMode.tsx:229",
+    "src/animation/ClipMode.tsx:380",
     "src/animation/Graph.tsx:158",
     "src/animation/ImportDialog.tsx:169",
     "src/animation/Timeline.tsx:725",
@@ -1264,7 +1264,7 @@
     "src/vm/upload.ts:429"
   ],
   "{n} 帧 · {loop}": [
-    "src/animation/ClipMode.tsx:287"
+    "src/animation/ClipMode.tsx:315"
   ],
   "{n} 帧 · {s} 秒": [
     "src/particles/groups/FrameStrip.tsx:218"
@@ -1457,7 +1457,7 @@
     "src/paint/Timeline.tsx:1904"
   ],
   "{p}（{threads} 条线程）": [
-    "src/scenes/ScenesPanel.tsx:152"
+    "src/scenes/ScenesPanel.tsx:153"
   ],
   "{p}（不在当前场景）": [
     "src/panels/sprites/SpritesPanel.tsx:794",
@@ -1508,7 +1508,7 @@
     "src/library/LibraryDetails.tsx:266"
   ],
   "{spriteCount} 个角色": [
-    "src/scenes/ScenesPanel.tsx:348"
+    "src/scenes/ScenesPanel.tsx:349"
   ],
   "{sprite} · 声音 {name}": [
     "src/collab/comments/Comments.tsx:572"
@@ -1526,7 +1526,7 @@
     "src/scenes/DormantPanel.tsx:38"
   ],
   "{threads} 条线程": [
-    "src/scenes/ScenesPanel.tsx:356"
+    "src/scenes/ScenesPanel.tsx:357"
   ],
   "{time} 拍摄 · {n} 项与现在不同": [
     "src/datapanel/v2/DataPanel2.tsx:400"
@@ -1920,7 +1920,7 @@
     "src/codemode/procedureLease.ts:92"
   ],
   "一次性动画：盖在平时动画上，播完回去": [
-    "src/animation/ClipMode.tsx:298"
+    "src/animation/ClipMode.tsx:326"
   ],
   "一次性设置一组瓦片的连接": [
     "src/tilemap/editor/Inspector.tsx:1124"
@@ -2080,6 +2080,9 @@
   ],
   "上次运行时显卡出错，已停用": [
     "src/particles/CodeDock.tsx:113"
+  ],
+  "上浮淡入": [
+    "src/animation/motionPresets.ts:39"
   ],
   "上移 1（Shift ×10）": [
     "src/ui/keymap.ts:637"
@@ -2334,7 +2337,7 @@
     "src/sound2/io/midiIn.ts:758"
   ],
   "不支持场景的编辑器仅能看到入口场景「{name}」，在其中保存将丢失其余场景。": [
-    "src/scenes/ScenesPanel.tsx:755"
+    "src/scenes/ScenesPanel.tsx:757"
   ],
   "不支持此种赋值方式": [
     "src/codemode/messages.ts:26"
@@ -2789,6 +2792,7 @@
     "src/sound2/audio/soundfont.ts:160"
   ],
   "交叉淡化": [
+    "src/scenes/TransitionControls.tsx:9",
     "src/sound2/ui/SamplerPanel.tsx:809"
   ],
   "交叉溶解不进行配对，这些选项不起作用": [
@@ -3015,13 +3019,13 @@
     "src/search/replace/ReplacePanel.tsx:969"
   ],
   "从 .sb3 文件导入一个场景": [
-    "src/scenes/ScenesPanel.tsx:856"
+    "src/scenes/ScenesPanel.tsx:858"
   ],
   "从 Aseprite 导入…": [
-    "src/animation/ClipMode.tsx:148"
+    "src/animation/ClipMode.tsx:170"
   ],
   "从 GIF 导入…": [
-    "src/animation/ClipMode.tsx:149"
+    "src/animation/ClipMode.tsx:171"
   ],
   "从 x: %1 y: %2 到 x: %3 y: %4 的方向\u0004积木": [
     "src/blocks/loadBlockly.ts:263"
@@ -3129,7 +3133,7 @@
     "src/animation/TemplatePick.tsx:62"
   ],
   "从此场景开始运行": [
-    "src/scenes/ScenesPanel.tsx:541"
+    "src/scenes/ScenesPanel.tsx:542"
   ],
   "从此瓦片向后查找，遇到完全透明的瓦片即停止，之前的瓦片均作为帧": [
     "src/tilemap/editor/Inspector.tsx:706"
@@ -3150,7 +3154,7 @@
     "src/animation/TemplatePick.tsx:87"
   ],
   "从精灵图导入…": [
-    "src/animation/ClipMode.tsx:147"
+    "src/animation/ClipMode.tsx:169"
   ],
   "从背包中移除": [
     "src/apps/BackpackPanel.tsx:175"
@@ -3372,24 +3376,24 @@
     "src/animation/shared.tsx:72"
   ],
   "位置": [
-    "src/animation/ClipMode.tsx:310",
+    "src/animation/ClipMode.tsx:338",
     "src/blocks/loadBlockly.ts:95",
     "src/debug/f3/EditUI.tsx:521",
     "src/debug/f3/index.ts:195",
     "src/debug/f3/layout.ts:149",
     "src/debug/f3/overlay.ts:752",
     "src/debug/f3/sources.ts:420",
+    "src/engine/RigEditor.tsx:2747",
+    "src/engine/Section.tsx:661",
     "src/engine/menus.ts:122",
     "src/engine/pages/fx/EmitterPanel.tsx:186",
     "src/engine/pages/fx/EmitterPanel.tsx:206",
     "src/engine/pages/fx/LightPanel.tsx:159",
     "src/engine/pages/fx/LightPanel.tsx:179",
-    "src/engine/RigEditor.tsx:2747",
-    "src/engine/Section.tsx:661",
     "src/library/LibraryDetails.tsx:160",
-    "src/paint2/ui/bits.tsx:66",
     "src/paint2/ui/Design.tsx:336",
     "src/paint2/ui/GradientEditor.tsx:587",
+    "src/paint2/ui/bits.tsx:66",
     "src/particles/pops.tsx:207",
     "src/tilemap/editor/Inspector.tsx:302"
   ],
@@ -4001,10 +4005,10 @@
     "src/tilemap/shapes.tsx:31"
   ],
   "借用「{v}」": [
-    "src/animation/ClipMode.tsx:202"
+    "src/animation/ClipMode.tsx:230"
   ],
   "值": [
-    "src/animation/ClipMode.tsx:313",
+    "src/animation/ClipMode.tsx:341",
     "src/apps/DataPanel.tsx:176",
     "src/datapanel/Detail.tsx:385",
     "src/datapanel/ListTable.tsx:175",
@@ -4073,8 +4077,8 @@
     "src/library/LibraryDetails.tsx:122",
     "src/library/LibraryDetails.tsx:123",
     "src/paint/Timeline.tsx:1940",
-    "src/scenes/ScenesPanel.tsx:118",
-    "src/scenes/ScenesPanel.tsx:502",
+    "src/scenes/ScenesPanel.tsx:119",
+    "src/scenes/ScenesPanel.tsx:503",
     "src/sound/RecordModal.tsx:188",
     "src/sound/SoundEditor.tsx:291",
     "src/sound2/ui/SoundList.tsx:957",
@@ -4150,6 +4154,9 @@
   ],
   "像素化到": [
     "src/paint2/ui/Design.tsx:1056"
+  ],
+  "像素化淡出": [
+    "src/scenes/TransitionControls.tsx:13"
   ],
   "像素，也可拖动地图内侧的角调整": [
     "src/ui/SettingsDialog.tsx:592"
@@ -4296,19 +4303,19 @@
     "src/animation/Graph.tsx:1202",
     "src/animation/MachineMode.tsx:331",
     "src/animation/StatePanel.tsx:193",
-    "src/panels/sprites/menus.tsx:517",
     "src/panels/sprites/SceneScopeDialog.tsx:149",
-    "src/scenes/ScenesPanel.tsx:280",
-    "src/scenes/SceneSwitcher.tsx:51"
+    "src/panels/sprites/menus.tsx:517",
+    "src/scenes/SceneSwitcher.tsx:51",
+    "src/scenes/ScenesPanel.tsx:281"
   ],
   "入口函数": [
     "src/particles/CodeReference.tsx:81"
   ],
   "入口场景": [
-    "src/scenes/ScenesPanel.tsx:279"
+    "src/scenes/ScenesPanel.tsx:280"
   ],
   "入口场景不能卸载": [
-    "src/scenes/ScenesPanel.tsx:89"
+    "src/scenes/ScenesPanel.tsx:90"
   ],
   "全字": [
     "src/search/replace/ReplacePanel.tsx:866"
@@ -4672,7 +4679,7 @@
     "src/sound2/model/presets.ts:298"
   ],
   "关键帧 · {track}": [
-    "src/animation/ClipMode.tsx:302"
+    "src/animation/ClipMode.tsx:330"
   ],
   "关闭": [
     "src/announcements/AnnouncementDialog.tsx:121",
@@ -5179,7 +5186,7 @@
     "src/animation/MachineMode.tsx:412"
   ],
   "切场景时留在场上的角色": [
-    "src/scenes/ScenesPanel.tsx:351"
+    "src/scenes/ScenesPanel.tsx:352"
   ],
   "切开": [
     "src/sound2/ui/PianoRoll.tsx:2543"
@@ -5213,7 +5220,7 @@
     "src/panels/sprites2/useExplorer.tsx:547"
   ],
   "切换到此场景": [
-    "src/scenes/ScenesPanel.tsx:523"
+    "src/scenes/ScenesPanel.tsx:524"
   ],
   "切换到第 1 页": [
     "src/ui/keymap.ts:194"
@@ -5399,7 +5406,7 @@
     "src/panels/sprites/menus.tsx:673",
     "src/panels/sprites/menus.tsx:861",
     "src/particles/groups/FrameStrip.tsx:159",
-    "src/scenes/ScenesPanel.tsx:550",
+    "src/scenes/ScenesPanel.tsx:551",
     "src/sound2/ui/ArrangeView.tsx:421",
     "src/sound2/ui/SoundList.tsx:1131",
     "src/sound2/ui/SoundList.tsx:1666",
@@ -5457,18 +5464,18 @@
     "src/animation/Timeline.tsx:659",
     "src/animation/Timeline.tsx:808",
     "src/animation/Timeline.tsx:863",
+    "src/apps/LeaderboardPanel.tsx:45",
     "src/apps/backpack/CloudBackpack.tsx:429",
     "src/apps/backpack/CloudBackpack.tsx:865",
-    "src/apps/LeaderboardPanel.tsx:45",
     "src/blocks/CustomBlockDialog.tsx:872",
     "src/collab/comments/MessageActions.tsx:42",
     "src/collab/comments/MessageActions.tsx:42",
     "src/collab/ui/CollabPanel.tsx:623",
     "src/datapanel/ListText.tsx:172",
-    "src/datapanel/v2/actions.tsx:190",
-    "src/datapanel/v2/actions.tsx:316",
     "src/datapanel/v2/Inspector.tsx:101",
     "src/datapanel/v2/VarTable.tsx:937",
+    "src/datapanel/v2/actions.tsx:190",
+    "src/datapanel/v2/actions.tsx:316",
     "src/debug/DebugPanel.tsx:1250",
     "src/debug/DebugPanel.tsx:1264",
     "src/debug/DebugPanel.tsx:1274",
@@ -5479,12 +5486,12 @@
     "src/dock/LayoutBar.tsx:522",
     "src/dock/LayoutBar.tsx:524",
     "src/engine/CostumeTree.tsx:203",
+    "src/engine/RigEditor.tsx:2483",
     "src/engine/menus.ts:110",
     "src/engine/menus.ts:124",
     "src/engine/pages/fx/FxRoot.tsx:461",
     "src/engine/pages/fx/FxRoot.tsx:585",
     "src/engine/pages/fx/ScenePanel.tsx:119",
-    "src/engine/RigEditor.tsx:2483",
     "src/history/HistoryPanel.tsx:138",
     "src/history/HistoryPanel.tsx:453",
     "src/history/HistoryPanel.tsx:495",
@@ -5511,31 +5518,31 @@
     "src/paint2/ui/ContextMenu.tsx:170",
     "src/panels/AssetStrip.tsx:206",
     "src/panels/AssetStrip.tsx:207",
+    "src/panels/sprites/SpritesPanel.tsx:804",
     "src/panels/sprites/menus.tsx:478",
     "src/panels/sprites/menus.tsx:724",
     "src/panels/sprites/menus.tsx:811",
     "src/panels/sprites/menus.tsx:901",
-    "src/panels/sprites/SpritesPanel.tsx:804",
     "src/panels/sprites2/useExplorer.tsx:556",
     "src/particles/EffectEditor.tsx:158",
     "src/particles/EffectEditor.tsx:831",
     "src/particles/Gallery.tsx:45",
+    "src/particles/LeftCard.tsx:51",
+    "src/particles/LeftCard.tsx:218",
     "src/particles/groups/Advanced.tsx:213",
     "src/particles/groups/Advanced.tsx:239",
     "src/particles/groups/Emit.tsx:164",
     "src/particles/groups/FrameStrip.tsx:163",
     "src/particles/groups/Kids.tsx:111",
     "src/particles/groups/Move.tsx:231",
-    "src/particles/LeftCard.tsx:51",
-    "src/particles/LeftCard.tsx:218",
     "src/particles/pops.tsx:405",
-    "src/scenes/ScenesPanel.tsx:593",
+    "src/scenes/ScenesPanel.tsx:594",
     "src/search/replace/ReplacePanel.tsx:629",
     "src/search/replace/ReplacePanel.tsx:953",
     "src/sound2/ui/AutomationLane.tsx:1059",
     "src/sound2/ui/SoundEditor.tsx:1304",
-    "src/sound2/ui/SoundfontDialog.tsx:275",
     "src/sound2/ui/SoundList.tsx:1183",
+    "src/sound2/ui/SoundfontDialog.tsx:275",
     "src/sound2/ui/WaveView.tsx:1033",
     "src/themes/useThemeActions.tsx:92",
     "src/themes/useThemeActions.tsx:127",
@@ -5648,7 +5655,7 @@
     "src/blocks/replaceMenu.ts:119"
   ],
   "删除关键帧": [
-    "src/animation/ClipMode.tsx:304",
+    "src/animation/ClipMode.tsx:332",
     "src/animation/Timeline.tsx:937"
   ],
   "删除列表的全部项目": [
@@ -5700,10 +5707,10 @@
     "src/tilemap/editor/PaintBox.tsx:365"
   ],
   "删除场景": [
-    "src/scenes/ScenesPanel.tsx:328"
+    "src/scenes/ScenesPanel.tsx:329"
   ],
   "删除场景 {name}": [
-    "src/scenes/ScenesPanel.tsx:329"
+    "src/scenes/ScenesPanel.tsx:330"
   ],
   "删除场景「{name}」": [
     "src/scenes/scenes.ts:263"
@@ -5804,7 +5811,7 @@
     "src/tilemap/editor/PaintBox.tsx:575"
   ],
   "删除片段": [
-    "src/animation/ClipMode.tsx:96",
+    "src/animation/ClipMode.tsx:97",
     "src/sound2/ui/ArrangeView.tsx:508"
   ],
   "删除状态": [
@@ -6000,7 +6007,7 @@
     "src/paint2/ui/NodeTools.tsx:104"
   ],
   "前台场景无法卸载，请先切换到其他场景": [
-    "src/scenes/ScenesPanel.tsx:87"
+    "src/scenes/ScenesPanel.tsx:88"
   ],
   "前后景互换": [
     "src/ui/keymap.ts:560"
@@ -6024,7 +6031,7 @@
     "src/paint2/ui/BitmapControls.tsx:53"
   ],
   "前移": [
-    "src/scenes/ScenesPanel.tsx:566"
+    "src/scenes/ScenesPanel.tsx:567"
   ],
   "前置延迟": [
     "src/sound2/audio/effects.ts:66"
@@ -6193,8 +6200,8 @@
     "src/sound2/ui/TrackList.tsx:1258"
   ],
   "加载": [
-    "src/scenes/ScenesPanel.tsx:134",
-    "src/scenes/ScenesPanel.tsx:504"
+    "src/scenes/ScenesPanel.tsx:135",
+    "src/scenes/ScenesPanel.tsx:505"
   ],
   "加载中": [
     "src/extensions/ExtensionDetail.tsx:238",
@@ -6265,6 +6272,10 @@
   ],
   "动作和按键组": [
     "src/input/InputPanel.tsx:375"
+  ],
+  "动作预设": [
+    "src/animation/ClipMode.tsx:168",
+    "src/animation/ClipMode.tsx:180"
   ],
   "动态模式以此为基准：锁定的一边使用该数值": [
     "src/ui/SettingsDialog.tsx:230"
@@ -6604,8 +6615,8 @@
     "src/extensions/ExtensionDetail.tsx:216",
     "src/extensions/ExtensionLibrary.tsx:741",
     "src/plugins/PluginSettings.tsx:258",
-    "src/scenes/ScenesPanel.tsx:126",
-    "src/scenes/ScenesPanel.tsx:503"
+    "src/scenes/ScenesPanel.tsx:127",
+    "src/scenes/ScenesPanel.tsx:504"
   ],
   "卸载了 {n} 个场景": [
     "src/scenes/scenes.ts:518"
@@ -6614,7 +6625,7 @@
     "src/extensions/library.ts:269"
   ],
   "卸载闲置场景": [
-    "src/scenes/ScenesPanel.tsx:751"
+    "src/scenes/ScenesPanel.tsx:753"
   ],
   "压低": [
     "src/sound2/ui/SynthPanel.tsx:564"
@@ -6655,6 +6666,9 @@
   ],
   "原位粘贴": [
     "src/ui/keymap.ts:629"
+  ],
+  "原地旋转": [
+    "src/animation/motionPresets.ts:35"
   ],
   "原声与效果声的比例。为 0 时完全听不到该效果。": [
     "src/sound2/ui/Inspector.tsx:185"
@@ -6798,10 +6812,13 @@
     "src/animation/Graph.tsx:1246"
   ],
   "双击重命名": [
-    "src/animation/ClipMode.tsx:199"
+    "src/animation/ClipMode.tsx:227"
   ],
   "双击页签": [
     "src/ui/keymap.ts:743"
+  ],
+  "双拍心跳": [
+    "src/animation/motionPresets.ts:33"
   ],
   "双曲线": [
     "src/particles/groups/Advanced.tsx:64"
@@ -7119,6 +7136,9 @@
   ],
   "受光源照亮的比例，远景通常调低": [
     "src/engine/pages/fx/SelfPanel.tsx:134"
+  ],
+  "受击回弹": [
+    "src/animation/motionPresets.ts:50"
   ],
   "受场景中的光源照亮": [
     "src/particles/groups/Look.tsx:225"
@@ -7693,7 +7713,7 @@
     "src/particles/groups/Move.tsx:111"
   ],
   "名字": [
-    "src/animation/ClipMode.tsx:289",
+    "src/animation/ClipMode.tsx:317",
     "src/animation/MachineMode.tsx:425",
     "src/animation/MachineMode.tsx:470",
     "src/animation/StatePanel.tsx:114",
@@ -7744,7 +7764,7 @@
     "src/vm/tree.ts:1216"
   ],
   "名称和位置将保留": [
-    "src/scenes/ScenesPanel.tsx:589"
+    "src/scenes/ScenesPanel.tsx:590"
   ],
   "名称已存在": [
     "src/engine/pages/fx/ScenePanel.tsx:253"
@@ -7759,7 +7779,7 @@
     "src/paint2/ui/NodeTools.tsx:104"
   ],
   "后移": [
-    "src/scenes/ScenesPanel.tsx:572"
+    "src/scenes/ScenesPanel.tsx:573"
   ],
   "后缀只能是 1 到 8 个字母或数字": [
     "src/panels/sprites/treeOps.ts:282",
@@ -7774,11 +7794,17 @@
   "向上和左右扩大": [
     "src/paint2/ui/Design.tsx:1103"
   ],
+  "向上滑出": [
+    "src/scenes/TransitionControls.tsx:10"
+  ],
   "向下": [
     "src/paint2/ui/ArrayPanel.tsx:40"
   ],
   "向下和左右扩大": [
     "src/paint2/ui/Design.tsx:1097"
+  ],
+  "向下滑出": [
+    "src/scenes/TransitionControls.tsx:10"
   ],
   "向下的重力为负 Y 值；也可在画布上拖动蓝色控制点": [
     "src/particles/groups/Move.tsx:253"
@@ -7795,6 +7821,9 @@
   "向右和上下扩大": [
     "src/paint2/ui/Design.tsx:1099"
   ],
+  "向右滑出": [
+    "src/scenes/TransitionControls.tsx:10"
+  ],
   "向外（正）或向内（负）等距偏移": [
     "src/paint2/ui/Design.tsx:662"
   ],
@@ -7809,6 +7838,9 @@
   ],
   "向左和上下扩大": [
     "src/paint2/ui/Design.tsx:1101"
+  ],
+  "向左滑出": [
+    "src/scenes/TransitionControls.tsx:10"
   ],
   "向心力": [
     "src/particles/groups/Move.tsx:74"
@@ -8268,6 +8300,9 @@
     "src/particles/groups/Emit.tsx:25",
     "src/particles/pops.tsx:118"
   ],
+  "圆形展开": [
+    "src/scenes/TransitionControls.tsx:11"
+  ],
   "圆形积木圆度": [
     "src/themes/ThemePanel.tsx:121"
   ],
@@ -8547,7 +8582,7 @@
     "src/debug/DebugPanel.tsx:1010"
   ],
   "在此编辑": [
-    "src/scenes/ScenesPanel.tsx:529"
+    "src/scenes/ScenesPanel.tsx:530"
   ],
   "在水里": [
     "src/animation/shared.tsx:30"
@@ -8622,6 +8657,9 @@
   ],
   "在舞台上标出": [
     "src/datapanel/v2/TargetsView.tsx:686"
+  ],
+  "在舞台上预览转场，不切换场景": [
+    "src/scenes/TransitionControls.tsx:63"
   ],
   "在舞台工具栏显示鼠标指针在舞台上的实时坐标": [
     "src/ui/SettingsDialog.tsx:814"
@@ -8753,9 +8791,9 @@
     "src/panels/registry.tsx:195",
     "src/panels/sprites/folderIcons.tsx:58",
     "src/particles/groups/Move.tsx:110",
+    "src/scenes/ScenesPanel.tsx:784",
     "src/scenes/scenes.ts:101",
     "src/scenes/scenes.ts:171",
-    "src/scenes/ScenesPanel.tsx:782",
     "src/tour/steps.ts:83",
     "src/ui/AboutPane.tsx:51"
   ],
@@ -8788,6 +8826,9 @@
   ],
   "场景设置": [
     "src/engine/pages/fx/FxRoot.tsx:942"
+  ],
+  "场景转场": [
+    "src/scenes/TransitionControls.tsx:53"
   ],
   "均存储在此设备的浏览器中": [
     "src/history/dialogs.tsx:187"
@@ -9165,7 +9206,7 @@
     "src/debug/f3/EditUI.tsx:249"
   ],
   "复制片段": [
-    "src/animation/ClipMode.tsx:90"
+    "src/animation/ClipMode.tsx:91"
   ],
   "复制积木时同时复制文本": [
     "src/ui/SettingsDialog.tsx:895"
@@ -9223,19 +9264,19 @@
   ],
   "外观": [
     "src/animation/AnimRoot.tsx:69",
-    "src/animation/ClipMode.tsx:345",
+    "src/animation/ClipMode.tsx:373",
     "src/blocks/blockText.ts:50",
     "src/blocks/procedureAppearance.ts:40",
     "src/datapanel/v2/TargetsView.tsx:707",
     "src/debug/f3/EditUI.tsx:702",
     "src/debug/f3/overlay.ts:1564",
     "src/debug/rules.ts:69",
-    "src/paint2/ui/bits.tsx:66",
     "src/paint2/ui/Design.tsx:711",
+    "src/paint2/ui/bits.tsx:66",
     "src/particles/Inspector.tsx:39",
     "src/themes/BlockLookSections.tsx:28",
-    "src/themes/model.ts:51",
     "src/themes/ThemePanel.tsx:51",
+    "src/themes/model.ts:51",
     "src/tilemap/editor/Inspector.tsx:195"
   ],
   "外观中的贴图": [
@@ -9836,6 +9877,9 @@
   "对上 {a} / {b} 个片段": [
     "src/animation/TemplatePick.tsx:80"
   ],
+  "对开幕布": [
+    "src/scenes/TransitionControls.tsx:11"
+  ],
   "对所选项…": [
     "src/paint/Timeline.tsx:2062"
   ],
@@ -9946,8 +9990,8 @@
     "src/paint2/ui/Tools.tsx:89"
   ],
   "导入场景": [
-    "src/scenes/scenes.ts:200",
-    "src/scenes/ScenesPanel.tsx:863"
+    "src/scenes/ScenesPanel.tsx:865",
+    "src/scenes/scenes.ts:200"
   ],
   "导入并替换…": [
     "src/datapanel/Detail.tsx:556"
@@ -10029,7 +10073,7 @@
     "src/ui/SettingsDialog.tsx:407"
   ],
   "导出为 .sb3": [
-    "src/scenes/ScenesPanel.tsx:580"
+    "src/scenes/ScenesPanel.tsx:581"
   ],
   "导出为 CSV": [
     "src/datapanel/Detail.tsx:560"
@@ -10698,7 +10742,7 @@
     "src/paint/FrameTimeline.tsx:23"
   ],
   "展开侧栏": [
-    "src/dock/DockView.tsx:651"
+    "src/dock/DockView.tsx:663"
   ],
   "展开后可见": [
     "src/ui/PluginBar.tsx:1023"
@@ -10719,13 +10763,13 @@
     "src/plugins/builtin/dropdown-searchable.ts:234"
   ],
   "展开舞台": [
-    "src/dock/DockView.tsx:647",
-    "src/dock/DockView.tsx:648",
-    "src/dock/DockView.tsx:651"
+    "src/dock/DockView.tsx:659",
+    "src/dock/DockView.tsx:660",
+    "src/dock/DockView.tsx:663"
   ],
   "展开舞台与角色侧栏": [
-    "src/dock/DockView.tsx:647",
-    "src/dock/DockView.tsx:648"
+    "src/dock/DockView.tsx:659",
+    "src/dock/DockView.tsx:660"
   ],
   "展开舞台查看全部": [
     "src/debug/f3/overlay.ts:598"
@@ -10856,6 +10900,9 @@
   ],
   "左侧 3×3 为九宫格，右上 2×2 为四个内角，缺口朝向 2×2 的中心": [
     "src/tilemap/editor/terrainEdit.ts:15"
+  ],
+  "左侧滑入": [
+    "src/animation/motionPresets.ts:42"
   ],
   "左半格": [
     "src/tilemap/shapes.tsx:22"
@@ -11074,8 +11121,8 @@
     "src/paint/TweenSettings.tsx:147"
   ],
   "已卸载": [
-    "src/scenes/ScenesPanel.tsx:72",
-    "src/scenes/ScenesPanel.tsx:246"
+    "src/scenes/ScenesPanel.tsx:73",
+    "src/scenes/ScenesPanel.tsx:247"
   ],
   "已卸载的场景未计入。": [
     "src/datapanel/Detail.tsx:162"
@@ -11424,8 +11471,8 @@
     "src/debug/f3/index.ts:125",
     "src/debug/f3/overlay.ts:350",
     "src/debug/f3/sources.ts:411",
-    "src/scenes/ScenesPanel.tsx:71",
-    "src/scenes/ScenesPanel.tsx:245",
+    "src/scenes/ScenesPanel.tsx:72",
+    "src/scenes/ScenesPanel.tsx:246",
     "src/scenes/useScenes.ts:27"
   ],
   "已替换": [
@@ -11730,7 +11777,7 @@
     "src/paint2/ui/CostumeEditor.tsx:853"
   ],
   "帧率": [
-    "src/animation/ClipMode.tsx:290",
+    "src/animation/ClipMode.tsx:318",
     "src/animation/ImportDialog.tsx:368",
     "src/debug/DebugPanel.tsx:800",
     "src/debug/f3/EditUI.tsx:518",
@@ -11815,7 +11862,7 @@
     "src/engine/pages/fx/SelfPanel.tsx:200"
   ],
   "平时动画：被播放时记下，作为默认": [
-    "src/animation/ClipMode.tsx:298"
+    "src/animation/ClipMode.tsx:326"
   ],
   "平滑": [
     "src/paint2/ui/BitmapTools.tsx:280",
@@ -11929,6 +11976,9 @@
   ],
   "应用全部修改": [
     "src/sound2/model/doc.ts:344"
+  ],
+  "应用到作品中的所有场景切换": [
+    "src/scenes/TransitionControls.tsx:52"
   ],
   "应用到当前角色并打开": [
     "src/library/LibraryDetails.tsx:111"
@@ -12179,6 +12229,12 @@
   "弹性": [
     "src/particles/groups/Move.tsx:282"
   ],
+  "弹性登场": [
+    "src/animation/motionPresets.ts:36"
+  ],
+  "弹跳落地": [
+    "src/animation/motionPresets.ts:29"
+  ],
   "强光": [
     "src/paint2/ui/Design.tsx:93"
   ],
@@ -12250,7 +12306,7 @@
     "src/library/LibraryPanel.tsx:948",
     "src/paint2/ui/Design.tsx:1051",
     "src/panels/sprites/SceneScopeDialog.tsx:148",
-    "src/scenes/ScenesPanel.tsx:558"
+    "src/scenes/ScenesPanel.tsx:559"
   ],
   "当前 {CURRENTMENU}": [
     "src/debug/session.ts:737"
@@ -12560,7 +12616,8 @@
     "src/input/InputPanel.tsx:75"
   ],
   "循环": [
-    "src/animation/ClipMode.tsx:292",
+    "src/animation/ClipMode.tsx:144",
+    "src/animation/ClipMode.tsx:320",
     "src/animation/ImportDialog.tsx:30",
     "src/animation/ImportDialog.tsx:35",
     "src/animation/shared.tsx:12",
@@ -12670,6 +12727,9 @@
   ],
   "思考几秒": [
     "src/blocks/replaceMenu.ts:74"
+  ],
+  "急速突进": [
+    "src/animation/motionPresets.ts:46"
   ],
   "性能": [
     "src/debug/f3/EditUI.tsx:267",
@@ -12792,6 +12852,9 @@
   "悬浮于内容之上的元素的模糊程度；0 为关闭": [
     "src/themes/ThemePanel.tsx:593"
   ],
+  "悬浮摆动": [
+    "src/animation/motionPresets.ts:23"
+  ],
   "感受推、拉、运动和旋转。": [
     "src/extensions/catalogue.ts:258"
   ],
@@ -12852,7 +12915,7 @@
     "src/sound2/ui/SamplerPanel.tsx:623"
   ],
   "或者导入": [
-    "src/animation/ClipMode.tsx:234"
+    "src/animation/ClipMode.tsx:262"
   ],
   "或者把图片拖到这里": [
     "src/themes/ThemePanel.tsx:841"
@@ -13385,7 +13448,7 @@
     "src/particles/groups/Look.tsx:234"
   ],
   "拍": [
-    "src/animation/ClipMode.tsx:340",
+    "src/animation/ClipMode.tsx:368",
     "src/particles/groups/FrameStrip.tsx:212"
   ],
   "拍号": [
@@ -13948,7 +14011,7 @@
     "src/tilemap/editor/Layers.tsx:377"
   ],
   "按行列切开": [
-    "src/animation/ClipMode.tsx:237"
+    "src/animation/ClipMode.tsx:265"
   ],
   "按行列数": [
     "src/animation/ImportDialog.tsx:330"
@@ -13985,7 +14048,7 @@
     "src/animation/importers.ts:695"
   ],
   "按造型名识别": [
-    "src/animation/ClipMode.tsx:287"
+    "src/animation/ClipMode.tsx:315"
   ],
   "按量化格切分：一个全音符 → 八个八分音符": [
     "src/sound2/ui/PianoRoll.tsx:2548"
@@ -14182,6 +14245,9 @@
     "src/input/InputPanel.tsx:749",
     "src/input/TouchView.tsx:201"
   ],
+  "推进淡出": [
+    "src/scenes/TransitionControls.tsx:12"
+  ],
   "推高": [
     "src/sound2/ui/SynthPanel.tsx:564"
   ],
@@ -14296,7 +14362,7 @@
     "src/plugins/PluginPanel.tsx:26"
   ],
   "插值": [
-    "src/animation/ClipMode.tsx:329",
+    "src/animation/ClipMode.tsx:357",
     "src/blocks/loadBlockly.ts:88",
     "src/extensions/catalogue.ts:289",
     "src/themes/model.ts:56"
@@ -14531,7 +14597,7 @@
     "src/animation/Rules.tsx:138"
   ],
   "播放": [
-    "src/animation/ClipMode.tsx:288",
+    "src/animation/ClipMode.tsx:316",
     "src/animation/ImportDialog.tsx:371",
     "src/apps/backpack/CloudBackpack.tsx:563",
     "src/apps/backpack/CloudBackpack.tsx:564",
@@ -14565,6 +14631,7 @@
     "src/debug/session.ts:719"
   ],
   "播放一次": [
+    "src/animation/ClipMode.tsx:144",
     "src/particles/groups/Look.tsx:50"
   ],
   "播放一次：播完停在最后一帧。按生命周期：每颗粒子从出生到消失正好播一遍，适合爆炸、烟团": [
@@ -14672,7 +14739,7 @@
     "src/paint/FrameTimeline.tsx:23"
   ],
   "收起侧栏": [
-    "src/dock/DockView.tsx:662"
+    "src/dock/DockView.tsx:674"
   ],
   "收起出错信息": [
     "src/history/LoadFailed.tsx:158",
@@ -14710,13 +14777,13 @@
     "src/engine/RigEditor.tsx:2450"
   ],
   "收起舞台": [
-    "src/dock/DockView.tsx:658",
-    "src/dock/DockView.tsx:659",
-    "src/dock/DockView.tsx:662"
+    "src/dock/DockView.tsx:670",
+    "src/dock/DockView.tsx:671",
+    "src/dock/DockView.tsx:674"
   ],
   "收起舞台与角色侧栏": [
-    "src/dock/DockView.tsx:658",
-    "src/dock/DockView.tsx:659"
+    "src/dock/DockView.tsx:670",
+    "src/dock/DockView.tsx:671"
   ],
   "收起角色属性": [
     "src/panels/sprites/CollapsibleInspector.tsx:58"
@@ -15291,6 +15358,9 @@
   "斜俯视：地面俯视，人物与建筑竖直绘制": [
     "src/engine/pages/fx/ScenePanel.tsx:22"
   ],
+  "斜向擦除": [
+    "src/scenes/TransitionControls.tsx:11"
+  ],
   "斜角": [
     "src/paint2/ui/Design.tsx:1530"
   ],
@@ -15413,10 +15483,10 @@
     "src/tilemap/editor/NewMap.tsx:83"
   ],
   "新建场景": [
-    "src/scenes/scenes.ts:104",
-    "src/scenes/ScenesPanel.tsx:841",
-    "src/scenes/ScenesPanel.tsx:850",
-    "src/scenes/SceneSwitcher.tsx:56"
+    "src/scenes/SceneSwitcher.tsx:56",
+    "src/scenes/ScenesPanel.tsx:843",
+    "src/scenes/ScenesPanel.tsx:852",
+    "src/scenes/scenes.ts:104"
   ],
   "新建失败": [
     "src/files/gandiFiles.ts:280",
@@ -15497,9 +15567,9 @@
     "src/animation/Graph.tsx:817"
   ],
   "新建片段": [
-    "src/animation/ClipMode.tsx:142",
-    "src/animation/ClipMode.tsx:146",
-    "src/animation/ClipMode.tsx:232"
+    "src/animation/ClipMode.tsx:163",
+    "src/animation/ClipMode.tsx:167",
+    "src/animation/ClipMode.tsx:260"
   ],
   "新建状态": [
     "src/animation/Graph.tsx:398",
@@ -15622,6 +15692,9 @@
     "src/particles/CodeEditor.tsx:68",
     "src/particles/CodeReference.tsx:85"
   ],
+  "方块溶解": [
+    "src/scenes/TransitionControls.tsx:12"
+  ],
   "方头": [
     "src/paint2/ui/Design.tsx:1509"
   ],
@@ -15699,6 +15772,9 @@
   "旋转强度": [
     "src/particles/groups/Move.tsx:70"
   ],
+  "旋转收起": [
+    "src/animation/motionPresets.ts:54"
+  ],
   "旋转方式": [
     "src/datapanel/v2/TargetsView.tsx:89",
     "src/datapanel/v2/TargetsView.tsx:642",
@@ -15724,6 +15800,9 @@
   ],
   "旋转方式为左右翻转?": [
     "src/stage/monitorLabels.ts:60"
+  ],
+  "旋转缩小": [
+    "src/scenes/TransitionControls.tsx:13"
   ],
   "旋转角度与角速度（度）": [
     "src/particles/CodeReference.tsx:49"
@@ -16095,7 +16174,7 @@
     "src/paint2/ui/Design.tsx:640"
   ],
   "无需重新打开，编辑器位置不变": [
-    "src/scenes/ScenesPanel.tsx:537"
+    "src/scenes/ScenesPanel.tsx:538"
   ],
   "日": [
     "src/debug/session.ts:753",
@@ -16125,7 +16204,7 @@
     "src/libraries/LibraryPicker.tsx:33"
   ],
   "时长": [
-    "src/animation/ClipMode.tsx:339",
+    "src/animation/ClipMode.tsx:367",
     "src/library/LibraryDetails.tsx:153",
     "src/particles/groups/FrameStrip.tsx:212"
   ],
@@ -16216,19 +16295,19 @@
     "src/search/replace/BlockWell.tsx:117"
   ],
   "显示": [
-    "src/animation/ClipMode.tsx:316",
-    "src/animation/shared.tsx:60",
+    "src/animation/ClipMode.tsx:344",
     "src/animation/Timeline.tsx:884",
     "src/animation/Timeline.tsx:931",
+    "src/animation/shared.tsx:60",
     "src/datapanel/v2/DataPanel2.tsx:361",
     "src/datapanel/v2/TargetsView.tsx:86",
     "src/datapanel/v2/TargetsView.tsx:646",
     "src/debug/f3/EditUI.tsx:517",
     "src/debug/f3/sources.ts:427",
     "src/debug/session.ts:653",
-    "src/paint2/ui/bits.tsx:975",
     "src/paint2/ui/Layers.tsx:224",
     "src/paint2/ui/Layers.tsx:592",
+    "src/paint2/ui/bits.tsx:975",
     "src/panels/sprites/Inspector.tsx:539",
     "src/panels/sprites/SpritesPanel.tsx:984",
     "src/panels/sprites2/Row.tsx:203",
@@ -16270,7 +16349,7 @@
     "src/debug/session.ts:740"
   ],
   "显示到舞台": [
-    "src/scenes/ScenesPanel.tsx:536"
+    "src/scenes/ScenesPanel.tsx:537"
   ],
   "显示变量": [
     "src/datapanel/refs.ts:39"
@@ -16366,8 +16445,8 @@
     "src/paint/GifTimeline.tsx:151",
     "src/paint/GifTimeline.tsx:151",
     "src/particles/PlayBar.tsx:42",
-    "src/scenes/ScenesPanel.tsx:101",
-    "src/scenes/ScenesPanel.tsx:500",
+    "src/scenes/ScenesPanel.tsx:102",
+    "src/scenes/ScenesPanel.tsx:501",
     "src/sound2/ui/AudioFilePreview.tsx:122",
     "src/sound2/ui/AudioFilePreview.tsx:122",
     "src/ui/StageControls.tsx:96"
@@ -16429,7 +16508,7 @@
     "src/collab/comments/ChatFloat.tsx:250"
   ],
   "暂无片段": [
-    "src/animation/ClipMode.tsx:155"
+    "src/animation/ClipMode.tsx:183"
   ],
   "暂无规则。选择瓦片后点击「＋」，「{name}」中非空的格子将放置该瓦片": [
     "src/tilemap/editor/PaintBox.tsx:807"
@@ -16485,7 +16564,7 @@
     "src/sound2/ui/WaveView.tsx:110"
   ],
   "更多": [
-    "src/animation/ClipMode.tsx:206",
+    "src/animation/ClipMode.tsx:234",
     "src/collab/comments/Comments.tsx:175",
     "src/collab/comments/Comments.tsx:175",
     "src/history/HistoryPanel.tsx:264",
@@ -17990,13 +18069,13 @@
     "src/paint2/ui/CostumeEditor.tsx:3256"
   ],
   "正在编辑此场景": [
-    "src/scenes/ScenesPanel.tsx:291"
+    "src/scenes/ScenesPanel.tsx:292"
   ],
   "正在编辑此场景，舞台同时运行该场景": [
-    "src/scenes/ScenesPanel.tsx:290"
+    "src/scenes/ScenesPanel.tsx:291"
   ],
   "正在编辑此场景，请先切换到其他场景": [
-    "src/scenes/ScenesPanel.tsx:88"
+    "src/scenes/ScenesPanel.tsx:89"
   ],
   "正在请求麦克风…": [
     "src/sound/RecordModal.tsx:170"
@@ -18032,7 +18111,7 @@
     "src/collab/ui/CollabButton.tsx:359"
   ],
   "正在运行 {runningCount} · 线程 {threadCount} · 已卸载 {unloadedCount}": [
-    "src/scenes/ScenesPanel.tsx:733"
+    "src/scenes/ScenesPanel.tsx:735"
   ],
   "正在运行作品": [
     "src/agent/LocalMcpStatus.tsx:22"
@@ -18283,9 +18362,9 @@
     "src/sound2/ui/PianoRoll.tsx:2803"
   ],
   "此版本暂不支持": [
-    "src/scenes/ScenesPanel.tsx:86",
-    "src/scenes/ScenesPanel.tsx:137",
-    "src/scenes/ScenesPanel.tsx:749"
+    "src/scenes/ScenesPanel.tsx:87",
+    "src/scenes/ScenesPanel.tsx:138",
+    "src/scenes/ScenesPanel.tsx:751"
   ],
   "此版本缺少 {n} 个素材，无法打开": [
     "src/history/local.ts:488"
@@ -18425,7 +18504,7 @@
     "src/ui/ProjectSettings.tsx:130"
   ],
   "每个场景可单独导出为一个作品": [
-    "src/scenes/ScenesPanel.tsx:582"
+    "src/scenes/ScenesPanel.tsx:583"
   ],
   "每个工作区各有一个，半透明覆盖于一侧，拖动边缘可调整宽度；切换到造型编辑器时自动避让": [
     "src/ui/SettingsDialog.tsx:620"
@@ -18452,7 +18531,7 @@
     "src/particles/groups/Advanced.tsx:189"
   ],
   "每个标签一个片段": [
-    "src/animation/ClipMode.tsx:238"
+    "src/animation/ClipMode.tsx:266"
   ],
   "每个粒子独立存储的数值：生成时赋予初始值，修改器、代码和着色器均可读写": [
     "src/particles/groups/Advanced.tsx:209"
@@ -18500,7 +18579,7 @@
     "src/debug/rules.ts:302"
   ],
   "每帧一张造型": [
-    "src/animation/ClipMode.tsx:239",
+    "src/animation/ClipMode.tsx:267",
     "src/paint/GifTimeline.tsx:83",
     "src/paint/Timeline.tsx:1578"
   ],
@@ -18976,13 +19055,13 @@
     "src/paint/PaintPanel.tsx:576"
   ],
   "没有闲置的场景": [
-    "src/scenes/ScenesPanel.tsx:748"
+    "src/scenes/ScenesPanel.tsx:750"
   ],
   "没有音频引擎": [
     "src/sound/audio.ts:91"
   ],
   "没有，借用「{v}」": [
-    "src/animation/ClipMode.tsx:352"
+    "src/animation/ClipMode.tsx:380"
   ],
   "没装物理、或者物体不是物理角色时，速度和朝向按角色的位移算": [
     "src/animation/MachineMode.tsx:458"
@@ -19270,6 +19349,9 @@
   ],
   "淡入淡出方式": [
     "src/paint/TweenSettings.tsx:144"
+  ],
+  "淡入黑场": [
+    "src/scenes/TransitionControls.tsx:9"
   ],
   "淡出": [
     "src/particles/groups/Look.tsx:32",
@@ -19955,15 +20037,15 @@
   ],
   "片段\u0004动画": [
     "src/animation/AnimRoot.tsx:62",
-    "src/animation/ClipMode.tsx:119",
-    "src/animation/ClipMode.tsx:140",
+    "src/animation/ClipMode.tsx:120",
+    "src/animation/ClipMode.tsx:161",
     "src/animation/Graph.tsx:147",
     "src/animation/ImportDialog.tsx:350",
     "src/animation/ImportDialog.tsx:364",
-    "src/animation/model.ts:452",
     "src/animation/StatePanel.tsx:118",
     "src/animation/StatePanel.tsx:123",
-    "src/animation/TemplatePick.tsx:50"
+    "src/animation/TemplatePick.tsx:50",
+    "src/animation/model.ts:452"
   ],
   "片段\u0004编曲": [
     "src/sound2/ui/ArrangeView.tsx:1111",
@@ -19988,7 +20070,7 @@
     "src/library/LibraryPanel.tsx:976"
   ],
   "片段是一串造型，加上帧率和循环方式。从当前造型开始编排，或者导入现成的动画。": [
-    "src/animation/ClipMode.tsx:230"
+    "src/animation/ClipMode.tsx:258"
   ],
   "版本历史": [
     "src/App.tsx:945",
@@ -20302,6 +20384,9 @@
     "src/files/FileMedia.tsx:219",
     "src/panels/sprites/menus.tsx:856"
   ],
+  "用当前造型新建可编辑的动画片段": [
+    "src/animation/ClipMode.tsx:176"
+  ],
   "用我的": [
     "src/codemode/CodeView.tsx:603"
   ],
@@ -20317,7 +20402,7 @@
     "src/extensions/catalogue.ts:172"
   ],
   "用文件替换…": [
-    "src/scenes/ScenesPanel.tsx:588"
+    "src/scenes/ScenesPanel.tsx:589"
   ],
   "用新的": [
     "src/codemode/CodeView.tsx:604"
@@ -20524,6 +20609,9 @@
     "src/extensions/catalogue.ts:134",
     "src/extensions/catalogue.ts:145"
   ],
+  "百叶窗": [
+    "src/scenes/TransitionControls.tsx:11"
+  ],
   "的录制；点击「录制」返回实时。": [
     "src/debug/DebugPanel.tsx:784"
   ],
@@ -20555,6 +20643,9 @@
   ],
   "直接出现": [
     "src/paint/TweenSettings.tsx:137"
+  ],
+  "直接切换": [
+    "src/scenes/TransitionControls.tsx:9"
   ],
   "直线": [
     "src/paint2/ui/BitmapRail.tsx:38",
@@ -21167,6 +21258,7 @@
     "src/panels/sprites2/Dialogs.tsx:121"
   ],
   "移动": [
+    "src/engine/RigEditor.tsx:1516",
     "src/engine/pages/fx/Canvas.tsx:792",
     "src/engine/pages/fx/EmitterPanel.tsx:197",
     "src/engine/pages/fx/EmitterPanel.tsx:199",
@@ -21177,7 +21269,6 @@
     "src/engine/pages/fx/LightPanel.tsx:172",
     "src/engine/pages/fx/LightPanel.tsx:180",
     "src/engine/pages/fx/LightPanel.tsx:181",
-    "src/engine/RigEditor.tsx:1516",
     "src/paint/Timeline.tsx:775",
     "src/paint/Timeline.tsx:1131",
     "src/paint/Timeline.tsx:1525",
@@ -21185,7 +21276,7 @@
     "src/paint2/ui/BitmapRail.tsx:42",
     "src/panels/sprites/SpritesPanel.tsx:1398",
     "src/panels/sprites2/Dialogs.tsx:125",
-    "src/scenes/ScenesPanel.tsx:562",
+    "src/scenes/ScenesPanel.tsx:563",
     "src/ui/keymap.ts:548"
   ],
   "移动 {STEPS} 步": [
@@ -21452,7 +21543,7 @@
     "src/datapanel/v2/TargetsView.tsx:483"
   ],
   "第 {b} 拍": [
-    "src/animation/ClipMode.tsx:311",
+    "src/animation/ClipMode.tsx:339",
     "src/animation/Timeline.tsx:931"
   ],
   "第 {frame} 帧": [
@@ -21486,7 +21577,7 @@
     "src/animation/Timeline.tsx:710"
   ],
   "第 {n} 帧": [
-    "src/animation/ClipMode.tsx:337",
+    "src/animation/ClipMode.tsx:365",
     "src/particles/groups/FrameStrip.tsx:210"
   ],
   "第 {ordinal} 处": [
@@ -21837,7 +21928,7 @@
     "src/sound2/ui/SpectrogramView.tsx:1184"
   ],
   "精灵图": [
-    "src/animation/ClipMode.tsx:237"
+    "src/animation/ClipMode.tsx:265"
   ],
   "精简动效": [
     "src/ui/SettingsDialog.tsx:691"
@@ -21939,7 +22030,7 @@
     "src/paint2/ui/BitmapTools.tsx:190"
   ],
   "线性": [
-    "src/animation/ClipMode.tsx:331",
+    "src/animation/ClipMode.tsx:359",
     "src/particles/groups/Move.tsx:92",
     "src/sound2/ui/SpectrogramView.tsx:1201"
   ],
@@ -22106,8 +22197,8 @@
     "src/debug/DebugPanel.tsx:638",
     "src/debug/session.ts:750",
     "src/files/uploadCheck.tsx:36",
-    "src/scenes/ScenesPanel.tsx:109",
-    "src/scenes/ScenesPanel.tsx:501",
+    "src/scenes/ScenesPanel.tsx:110",
+    "src/scenes/ScenesPanel.tsx:502",
     "src/ui/StageControls.tsx:96"
   ],
   "继续\u0004积木": [
@@ -22144,7 +22235,7 @@
     "src/input/InputPanel.tsx:642"
   ],
   "缓动": [
-    "src/animation/ClipMode.tsx:331",
+    "src/animation/ClipMode.tsx:359",
     "src/paint/TweenSettings.tsx:116"
   ],
   "编号": [
@@ -22208,10 +22299,10 @@
     "src/engine/pages/fx/FxRoot.tsx:595"
   ],
   "编辑中": [
-    "src/scenes/ScenesPanel.tsx:64"
+    "src/scenes/ScenesPanel.tsx:65"
   ],
   "编辑中 · 舞台": [
-    "src/scenes/ScenesPanel.tsx:62"
+    "src/scenes/ScenesPanel.tsx:63"
   ],
   "编辑中的角色": [
     "src/debug/f3/EditUI.tsx:453",
@@ -22781,7 +22872,7 @@
     "src/particles/Inspector.tsx:48"
   ],
   "至少一个": [
-    "src/scenes/ScenesPanel.tsx:597"
+    "src/scenes/ScenesPanel.tsx:598"
   ],
   "至少播到": [
     "src/animation/MachineMode.tsx:397"
@@ -22794,12 +22885,13 @@
     "src/ui/SettingsDialog.tsx:497"
   ],
   "舞台": [
-    "src/agent/activity.ts:84",
     "src/App.tsx:681",
+    "src/agent/activity.ts:84",
     "src/apps/backpack/payloads.ts:243",
     "src/collab/ui/CollabButton.tsx:401",
     "src/datapanel/Detail.tsx:53",
     "src/datapanel/Detail.tsx:150",
+    "src/datapanel/VarList.tsx:74",
     "src/datapanel/v2/BroadcastView.tsx:173",
     "src/datapanel/v2/Inspector.tsx:46",
     "src/datapanel/v2/Inspector.tsx:241",
@@ -22808,34 +22900,33 @@
     "src/datapanel/v2/TargetsView.tsx:627",
     "src/datapanel/v2/TargetsView.tsx:810",
     "src/datapanel/v2/VarTable.tsx:168",
-    "src/datapanel/VarList.tsx:74",
     "src/debug/DebugPanel.tsx:276",
     "src/debug/DebugPanel.tsx:311",
     "src/debug/DebugPanel.tsx:1004",
     "src/debug/DebugPanel.tsx:1207",
     "src/debug/DebugPanel.tsx:1266",
     "src/debug/DebugPanel.tsx:1336",
+    "src/debug/Render.tsx:27",
+    "src/debug/Watch.tsx:233",
     "src/debug/f3/EditUI.tsx:453",
     "src/debug/f3/layout.ts:147",
     "src/debug/f3/sources.ts:376",
     "src/debug/f3/sources.ts:442",
-    "src/debug/Render.tsx:27",
     "src/debug/rules.ts:341",
-    "src/debug/Watch.tsx:233",
+    "src/files/FilePicker.tsx:47",
     "src/files/codeFiles.ts:187",
     "src/files/editor/Breadcrumb.tsx:32",
     "src/files/editor/Breadcrumb.tsx:37",
     "src/files/editor/Breadcrumb.tsx:39",
-    "src/files/FilePicker.tsx:47",
     "src/files/gandiFiles.ts:339",
     "src/files/gandiFiles.ts:343",
     "src/history/HistoryPanel.tsx:136",
     "src/history/local.ts:330",
     "src/input/InputPanel.tsx:665",
-    "src/library/library.ts:152",
-    "src/library/library.ts:172",
     "src/library/LibraryDetails.tsx:172",
     "src/library/LibraryPanel.tsx:968",
+    "src/library/library.ts:152",
+    "src/library/library.ts:172",
     "src/lint/index.ts:118",
     "src/paint/Timeline.tsx:294",
     "src/panels/registry.tsx:192",
@@ -22853,7 +22944,7 @@
     "src/panels/sprites2/StageHeader.tsx:84",
     "src/particles/pops.tsx:85",
     "src/particles/pops.tsx:414",
-    "src/scenes/ScenesPanel.tsx:64",
+    "src/scenes/ScenesPanel.tsx:65",
     "src/search/index.ts:102",
     "src/search/index.ts:312",
     "src/search/replace/valueMatch.ts:209",
@@ -22862,8 +22953,8 @@
     "src/tour/steps.ts:67",
     "src/ui/AboutPane.tsx:116",
     "src/ui/AboutPane.tsx:250",
-    "src/ui/barEntries.ts:50",
-    "src/ui/ProjectStats.tsx:45"
+    "src/ui/ProjectStats.tsx:45",
+    "src/ui/barEntries.ts:50"
   ],
   "舞台上的只能是全局的": [
     "src/blocks/VariableDialog.tsx:299",
@@ -22879,7 +22970,7 @@
     "src/panels/StagePanel.tsx:739"
   ],
   "舞台保持不变": [
-    "src/scenes/ScenesPanel.tsx:530"
+    "src/scenes/ScenesPanel.tsx:531"
   ],
   "舞台停靠在侧边时，编辑造型缩小、编辑声音收起，回到代码恢复": [
     "src/ui/SettingsDialog.tsx:663"
@@ -22891,7 +22982,7 @@
     "src/engine/registry.ts:512"
   ],
   "舞台和编辑器一同切换": [
-    "src/scenes/ScenesPanel.tsx:524"
+    "src/scenes/ScenesPanel.tsx:525"
   ],
   "舞台回到了舞台区。停下来以后接着编辑地图": [
     "src/tilemap/MapView.tsx:1506"
@@ -22933,10 +23024,10 @@
     "src/scenes/SceneSwitcher.tsx:102"
   ],
   "舞台正在运行「{name}」，编辑器位于其他场景": [
-    "src/scenes/ScenesPanel.tsx:739"
+    "src/scenes/ScenesPanel.tsx:741"
   ],
   "舞台正在运行此场景": [
-    "src/scenes/ScenesPanel.tsx:291"
+    "src/scenes/ScenesPanel.tsx:292"
   ],
   "舞台正被其他面板使用": [
     "src/engine/pages/fx/FxRoot.tsx:813"
@@ -22979,8 +23070,8 @@
     "src/datapanel/VarList.tsx:30"
   ],
   "舞台：{name}": [
-    "src/scenes/ScenesPanel.tsx:741",
-    "src/scenes/SceneSwitcher.tsx:104"
+    "src/scenes/SceneSwitcher.tsx:104",
+    "src/scenes/ScenesPanel.tsx:743"
   ],
   "舞蹈\u0004素材标签": [
     "src/libraries/LibraryPicker.tsx:28"
@@ -23069,6 +23160,9 @@
   ],
   "菜单": [
     "src/tour/live.tsx:250"
+  ],
+  "菱形展开": [
+    "src/scenes/TransitionControls.tsx:12"
   ],
   "菱形格子，斜视角的地面。瓦片按宽度对齐格子，超出格子高度的部分立于格子之上": [
     "src/tilemap/editor/Inspector.tsx:837"
@@ -23677,7 +23771,7 @@
     "src/animation/MachineMode.tsx:387"
   ],
   "设为入口场景": [
-    "src/scenes/ScenesPanel.tsx:556"
+    "src/scenes/ScenesPanel.tsx:557"
   ],
   "设为定位层": [
     "src/particles/LeftCard.tsx:50"
@@ -23950,6 +24044,9 @@
   ],
   "请先填写「换成」": [
     "src/search/replace/ReplacePanel.tsx:691"
+  ],
+  "请先打开舞台再预览转场": [
+    "src/scenes/TransitionControls.tsx:47"
   ],
   "请先添加图层": [
     "src/tilemap/editor/Editor.tsx:221"
@@ -24487,7 +24584,7 @@
     "src/input/InputPanel.tsx:659"
   ],
   "跳变": [
-    "src/animation/ClipMode.tsx:331"
+    "src/animation/ClipMode.tsx:359"
   ],
   "跳转": [
     "src/collab/comments/MessageActions.tsx:28",
@@ -24589,6 +24686,9 @@
   "转到生成此图层的规则": [
     "src/particles/groups/Emit.tsx:97"
   ],
+  "转场时长": [
+    "src/scenes/TransitionControls.tsx:58"
+  ],
   "转换为": [
     "src/particles/groups/Kids.tsx:114",
     "src/particles/groups/Kids.tsx:135"
@@ -24626,6 +24726,9 @@
   ],
   "轻弹与重弹是两段不同的录音，而不只是音量差异。为同一键区添加第二份采样，并分别设为「轻」和「重」，即可获得力度变化。": [
     "src/sound2/ui/SamplerPanel.tsx:856"
+  ],
+  "轻柔呼吸": [
+    "src/animation/motionPresets.ts:19"
   ],
   "轻档不记积木": [
     "src/debug/DebugPanel.tsx:1073"
@@ -24785,8 +24888,8 @@
     "src/debug/f3/layout.ts:144",
     "src/input/InputPanel.tsx:1020",
     "src/input/InputPanel.tsx:1020",
-    "src/scenes/ScenesPanel.tsx:93",
-    "src/scenes/ScenesPanel.tsx:543",
+    "src/scenes/ScenesPanel.tsx:94",
+    "src/scenes/ScenesPanel.tsx:544",
     "src/ui/ProjectSettings.tsx:101"
   ],
   "运行与舞台": [
@@ -24798,8 +24901,8 @@
     "src/animation/MachineMode.tsx:479",
     "src/debug/DebugPanel.tsx:49",
     "src/debug/f3/sources.ts:411",
-    "src/scenes/ScenesPanel.tsx:70",
-    "src/scenes/ScenesPanel.tsx:244",
+    "src/scenes/ScenesPanel.tsx:71",
+    "src/scenes/ScenesPanel.tsx:245",
     "src/scenes/useScenes.ts:28"
   ],
   "运行中的脚本数": [
@@ -24861,7 +24964,7 @@
     "src/ui/StageControls.tsx:85"
   ],
   "运行（后台）": [
-    "src/scenes/ScenesPanel.tsx:499"
+    "src/scenes/ScenesPanel.tsx:500"
   ],
   "近 10 秒": [
     "src/datapanel/v2/BroadcastView.tsx:210",
@@ -24957,7 +25060,7 @@
     "src/dock/DockRoot.tsx:1324"
   ],
   "还原为自动识别": [
-    "src/animation/ClipMode.tsx:93"
+    "src/animation/ClipMode.tsx:94"
   ],
   "还原到 100%": [
     "src/animation/Graph.tsx:1311"
@@ -25000,7 +25103,7 @@
     "src/input/TouchView.tsx:214"
   ],
   "还没有动画片段": [
-    "src/animation/ClipMode.tsx:229"
+    "src/animation/ClipMode.tsx:257"
   ],
   "还没有声音，用左边的按钮上传，或者从别的角色拖进来": [
     "src/sound/SoundEditor.tsx:264"
@@ -25706,18 +25809,18 @@
     "src/particles/groups/Emit.tsx:109"
   ],
   "造型": [
-    "src/animation/ClipMode.tsx:338",
+    "src/animation/ClipMode.tsx:366",
     "src/apps/backpack/CloudBackpack.tsx:27",
     "src/apps/backpack/CloudBackpack.tsx:32",
     "src/collab/comments/Comments.tsx:563",
     "src/collab/ui/CollabPanel.tsx:28",
     "src/datapanel/v2/TargetsView.tsx:85",
     "src/datapanel/v2/TargetsView.tsx:645",
+    "src/debug/Render.tsx:57",
     "src/debug/f3/index.ts:195",
     "src/debug/f3/layout.ts:150",
     "src/debug/f3/overlay.ts:753",
     "src/debug/f3/sources.ts:424",
-    "src/debug/Render.tsx:57",
     "src/debug/session.ts:753",
     "src/engine/CostumeTree.tsx:370",
     "src/engine/RigEditor.tsx:2640",
@@ -25733,10 +25836,10 @@
     "src/paint2/ui/Design.tsx:1291",
     "src/panels/AssetStrip.tsx:92",
     "src/panels/registry.tsx:197",
+    "src/panels/sprites/TreeRows.tsx:17",
     "src/panels/sprites/folderIcons.tsx:27",
     "src/panels/sprites/menus.tsx:234",
     "src/panels/sprites/menus.tsx:648",
-    "src/panels/sprites/TreeRows.tsx:17",
     "src/particles/groups/Emit.tsx:29",
     "src/search/index.ts:30",
     "src/search/index.ts:357",
@@ -25794,7 +25897,7 @@
     "src/paint/splitGif.ts:93"
   ],
   "造型按「跑1、跑2、跑3」这样命名，会自动认成片段「跑」。": [
-    "src/animation/ClipMode.tsx:249"
+    "src/animation/ClipMode.tsx:277"
   ],
   "造型数": [
     "src/debug/f3/sources.ts:363",
@@ -26042,12 +26145,12 @@
     "src/ui/DesktopUpdateDialog.tsx:128"
   ],
   "重命名": [
-    "src/animation/ClipMode.tsx:89",
+    "src/animation/ClipMode.tsx:90",
     "src/animation/Graph.tsx:838",
     "src/animation/Timeline.tsx:807",
     "src/apps/backpack/CloudBackpack.tsx:427",
-    "src/datapanel/v2/actions.tsx:294",
     "src/datapanel/v2/VarTable.tsx:928",
+    "src/datapanel/v2/actions.tsx:294",
     "src/debug/f3/EditUI.tsx:248",
     "src/dock/LayoutBar.tsx:516",
     "src/engine/pages/fx/FxRoot.tsx:563",
@@ -26067,7 +26170,7 @@
     "src/panels/sprites/menus.tsx:929",
     "src/particles/LeftCard.tsx:45",
     "src/particles/pops.tsx:403",
-    "src/scenes/ScenesPanel.tsx:548",
+    "src/scenes/ScenesPanel.tsx:549",
     "src/sound2/ui/ArrangeView.tsx:1271",
     "src/sound2/ui/SoundList.tsx:1121",
     "src/sound2/ui/SoundList.tsx:1204",
@@ -26107,7 +26210,7 @@
     "src/datapanel/v2/edits.ts:147"
   ],
   "重命名场景": [
-    "src/scenes/ScenesPanel.tsx:887"
+    "src/scenes/ScenesPanel.tsx:889"
   ],
   "重命名失败：{reason}": [
     "src/apps/backpack/CloudBackpack.tsx:341"
@@ -26241,6 +26344,9 @@
   "钉住": [
     "src/datapanel/Detail.tsx:90",
     "src/datapanel/VarList.tsx:229"
+  ],
+  "钟摆摇晃": [
+    "src/animation/motionPresets.ts:26"
   ],
   "钟琴": [
     "src/sound2/audio/soundfont.ts:137"
@@ -26634,13 +26740,13 @@
     "src/particles/groups/Advanced.tsx:46"
   ],
   "隐藏": [
-    "src/animation/ClipMode.tsx:316",
+    "src/animation/ClipMode.tsx:344",
     "src/animation/Timeline.tsx:884",
     "src/animation/Timeline.tsx:931",
     "src/debug/session.ts:654",
-    "src/paint2/ui/bits.tsx:975",
     "src/paint2/ui/Layers.tsx:224",
     "src/paint2/ui/Layers.tsx:592",
+    "src/paint2/ui/bits.tsx:975",
     "src/panels/sprites/Inspector.tsx:548",
     "src/panels/sprites/SpritesPanel.tsx:984",
     "src/panels/sprites2/Row.tsx:203",
@@ -26711,7 +26817,7 @@
     "src/blocks/ToolboxSettings.tsx:445"
   ],
   "需先运行该场景": [
-    "src/scenes/ScenesPanel.tsx:537"
+    "src/scenes/ScenesPanel.tsx:538"
   ],
   "需安装 {extensions} 后才能编辑": [
     "src/codemode/CodeView.tsx:590"
@@ -27093,7 +27199,8 @@
     "src/apps/AchievementsPanel.tsx:36",
     "src/files/FileEditor.tsx:486",
     "src/files/FileEditor.tsx:487",
-    "src/history/HistoryPanel.tsx:258"
+    "src/history/HistoryPanel.tsx:258",
+    "src/scenes/TransitionControls.tsx:63"
   ],
   "预览值": [
     "src/particles/Inspector.tsx:122"

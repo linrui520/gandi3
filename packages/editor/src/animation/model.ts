@@ -281,11 +281,11 @@ export const updateClip = (target: Any, objectId: string, clip: Clip, patch: Par
 };
 
 export const addClip = (target: Any, objectId: string, name: string, frames: Record<string, Frame[]>,
-    opts?: {fps?: number; loop?: LoopMode}): string => {
+    opts?: {fps?: number; loop?: LoopMode; tracks?: Track[]}): string => {
     const own = stored(target, objectId).clips;
     const id = newId('c');
     write(target, objectId, {clips: [...own, {id, name, fps: opts?.fps ?? 8, loop: opts?.loop ?? 'loop', frames, events: [], sounds: [],
-        tracks: [], auto: false}]}, t('新建动画片段「{name}」', {name}));
+        tracks: opts?.tracks ?? [], auto: false}]}, t('新建动画片段「{name}」', {name}));
     return id;
 };
 

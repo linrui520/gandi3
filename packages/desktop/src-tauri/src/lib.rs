@@ -14,6 +14,7 @@ use std::fs;
 use std::path::{Path, PathBuf};
 use std::sync::atomic::{AtomicU64, Ordering};
 use std::sync::{Arc, Mutex};
+#[cfg(not(target_os = "macos"))]
 use std::thread;
 use tauri::{AppHandle, Emitter, Manager, State, WebviewUrl, WebviewWindow, WebviewWindowBuilder, WindowEvent};
 
@@ -103,12 +104,12 @@ fn spawn_or_focus_launcher(app: &AppHandle) -> Result<(), String> {
         "launcher",
         WebviewUrl::App("launcher.html".into()),
     )
-    .title("Gandi 3 — 项目管理器")
+    .title(if cfg!(target_os = "macos") { "Gandi 3 Motion — 项目管理器" } else { "Gandi 3 — 项目管理器" })
     .inner_size(1080.0, 700.0)
     .min_inner_size(820.0, 540.0)
     .center()
     .resizable(true)
-    .decorations(false)
+    .decorations(cfg!(target_os = "macos"))
     .shadow(true)
     // 开发者工具只给编辑器窗口（正式版也开着，方便调试作品和扩展），项目管理器不开（和 tauri.conf.json 里启动时那个窗口一致）。
     .devtools(false)
@@ -183,7 +184,7 @@ fn spawn_or_focus_editor(
     .min_inner_size(960.0, 600.0)
     .center()
     .resizable(true)
-    .decorations(false)
+    .decorations(cfg!(target_os = "macos"))
     .shadow(true)
     .disable_drag_drop_handler()
     // 正式版也允许在编辑器里打开开发者工具（F12 / Ctrl+Shift+I）。
@@ -661,6 +662,8 @@ pub fn run() {
             updater::start(handle.clone());
             cli::start_up_watcher(handle.clone(), Arc::clone(&watcher_state));
             // 后台自动注册内置 `gandi` CLI 命令垫片，不阻塞首屏启动
+            // On macOS never overwrite an existing shell command during launch.
+            #[cfg(not(target_os = "macos"))]
             thread::spawn(move || {
                 let _ = cli::ensure_cli_shim(&handle, false);
             });
@@ -747,6 +750,23 @@ pub fn run() {
         .build(tauri::generate_context!())
         .expect("error while running Gandi 3 desktop application")
         .run(|app, event| {
+            // Finder sends file URLs, including when a running instance receives more projects.
+            #[cfg(target_os = "macos")]
+            if let tauri::RunEvent::Opened { urls } = &event {
+                let registry = app.state::<WindowRegistry>();
+                for url in urls {
+                    if let Ok(path) = url.to_file_path() {
+                        if let Some(file_path) = find_sb3_arg([path.to_string_lossy()]) {
+                            if let Err(err) = spawn_or_focus_editor(app, &registry, WindowLaunchSpec {
+                                path: Some(file_path),
+                                ..Default::default()
+                            }) {
+                                eprintln!("{err}");
+                            }
+                        }
+                    }
+                }
+            }
             // 「立即更新」会先关掉所有窗口；窗口都关完、程序真正退出时才启动安装包（见 updater.rs）
             if let tauri::RunEvent::Exit = event {
                 updater::on_exit(app);

@@ -312,6 +312,7 @@ const LauncherApp: React.FC = () => {
     const [ownedCollabUsage, setOwnedCollabUsage] = useState<{count: number; limit: number} | null>(null);
 
     const searchRef = useRef<HTMLInputElement>(null);
+    const nativeTitleBar = /Macintosh/i.test(navigator.userAgent);
     const appWindow = useMemo(() => getCurrentWindow(), []);
     const dismissedClipboardTokens = useRef(new Set<string>());
     const lastClipCheckAt = useRef(0);
@@ -463,7 +464,7 @@ const LauncherApp: React.FC = () => {
 
         let suppressClickUntil = 0;
         const onMouseDown = (e: MouseEvent): void => {
-            if (e.button !== 0 || e.clientY < 0 || e.clientY >= DRAG_H) return;
+            if (nativeTitleBar || e.button !== 0 || e.clientY < 0 || e.clientY >= DRAG_H) return;
             const target = e.target as HTMLElement | null;
             if (target?.closest(NON_DRAG_SELECTOR)) return;
             e.preventDefault();
@@ -518,7 +519,7 @@ const LauncherApp: React.FC = () => {
             window.removeEventListener('mousedown', onCloseMenu);
             void unresizePromise.then(fn => fn()).catch(() => undefined);
         };
-    }, [appWindow]);
+    }, [appWindow, nativeTitleBar]);
 
     const toggleTheme = (): void => {
         const next = theme === 'dark' ? 'light' : 'dark';
@@ -793,7 +794,7 @@ const LauncherApp: React.FC = () => {
             <LauncherAccount onNotice={showNotice} />
 
             {/* 没有标题栏：只有三个窗口按钮浮在右上角，永远在弹窗遮罩之上。 */}
-            <div className="win-chrome" role="group" aria-label="窗口控制">
+            {!nativeTitleBar && <div className="win-chrome" role="group" aria-label="窗口控制">
                 <button type="button" className="win-btn" title="最小化" aria-label="最小化" onClick={() => { void appWindow.minimize(); }}>
                     <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true">
                         <path d="M2 6h8" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" />
@@ -822,7 +823,7 @@ const LauncherApp: React.FC = () => {
                         <path d="M2.5 2.5l7 7M9.5 2.5l-7 7" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" />
                     </svg>
                 </button>
-            </div>
+            </div>}
 
             {/* 内容滚到顶上时淡出，不和浮着的窗口按钮叠在一起。 */}
             <div className={`launcher-fade${scrolled ? ' is-on' : ''}`} aria-hidden="true" />
@@ -952,8 +953,8 @@ const LauncherApp: React.FC = () => {
                                         : '还没有找到作品。新建一个，或者添加放作品的文件夹。'}
                             </p>
                         ) : (
-                            <ul className="proj-grid">
-                                {visibleProjects.map(item => {
+                            <ul className="proj-grid" key={JSON.stringify([filter, sort])}>
+                                {visibleProjects.map((item, index) => {
                                     const menuOpen = menuPath === item.path;
                                     const collab = item.collab ?? null;
                                     const isCollabDeleted = Boolean(collab?.deleted);
@@ -961,6 +962,7 @@ const LauncherApp: React.FC = () => {
                                     return (
                                         <li
                                             key={item.path}
+                                            style={{'--delay': `${Math.min(index, 8) * 24}ms`} as React.CSSProperties}
                                             className={`proj${isUnavailable ? ' is-missing' : ''}${menuOpen ? ' is-menu' : ''}`}
                                         >
                                             <button type="button" className="proj-open" title={collab ? (collab.roomName || item.name) : item.path} onClick={() => openProject(item)}>
@@ -1084,7 +1086,7 @@ const LauncherApp: React.FC = () => {
                         </button>
                         <span className="foot-cli" title={cliShim?.binDir || ''}>
                             <i className={cliShim?.installed ? 'is-ok' : ''} />
-                            {cliShim?.installed ? 'gandi CLI 已就绪' : '正在准备 CLI…'}
+                            {cliShim?.installed ? 'gandi CLI 已就绪' : nativeTitleBar ? 'Gandi 3 Motion' : '正在准备 CLI…'}
                         </span>
                         <LauncherUpdate onNotice={showNotice} />
                         <button

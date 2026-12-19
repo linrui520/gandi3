@@ -455,6 +455,18 @@ const ParkedChips: React.FC<{group: DockGroup}> = ({group}) => {
 };
 
 const GroupView: React.FC<{group: DockGroup}> = ({group}) => {
+    // Keep the last direction stable across renders, so unrelated editor updates cannot replay a tab switch.
+    const content = useRef<HTMLDivElement>(null);
+    const lastActive = useRef(group.active);
+    React.useLayoutEffect(() => {
+        const oldIndex = group.panels.indexOf(lastActive.current);
+        const nextIndex = group.panels.indexOf(group.active);
+        if (oldIndex !== nextIndex && content.current) {
+            content.current.style.setProperty('--dock-enter-x', oldIndex < 0 ? '0px' : nextIndex > oldIndex ? '9px' : '-9px');
+            content.current.style.setProperty('--dock-enter-y', oldIndex < 0 ? '4px' : '0px');
+        }
+        lastActive.current = group.active;
+    }, [group.active, group.panels]);
     const dock = useDock();
     useFollowView();
     const target = dock.dropTarget;
@@ -487,7 +499,7 @@ const GroupView: React.FC<{group: DockGroup}> = ({group}) => {
             data-group-id={group.id}
         >
             <TabStrip group={group} />
-            <div className="dock-content">
+            <div className="dock-content" ref={content}>
                 {group.panels.map(id => (
                     <PanelBody key={id} id={id} visible={id === group.active} />
                 ))}

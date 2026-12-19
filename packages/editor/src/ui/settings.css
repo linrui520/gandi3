@@ -1278,3 +1278,21 @@
 .settings-pane[data-searching] .settings-row[data-search-first]::before {
     display: none;
 }
+
+@media (prefers-reduced-motion: no-preference) {
+    .settings-nav-item.is-on::before {
+        animation: settings-marker calc(220ms * var(--g-motion)) ease-out backwards;
+    }
+    .settings-nav-item.is-on .settings-nav-icon {
+        animation: settings-icon calc(250ms * var(--g-motion)) ease-out;
+    }
+    .settings-pane:not(.is-searching) > [data-settings-section] {
+        animation: settings-section-in calc(190ms * var(--g-motion)) cubic-bezier(.22,1,.36,1) backwards;
+    }
+    .settings-card.is-on .settings-card-shape {
+        animation: settings-icon calc(240ms * var(--g-motion)) ease-out;
+    }
+}
+@keyframes settings-section-in { from { transform: translateX(9px); opacity: .18; } }
+@keyframes settings-marker { from { transform: scaleY(.12); } }
+@keyframes settings-icon { 0% { transform: scale(.78); } 55% { transform: scale(1.1); } }

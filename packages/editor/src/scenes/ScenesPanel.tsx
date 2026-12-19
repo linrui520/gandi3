@@ -7,6 +7,7 @@ import {
 } from './useScenes';
 import {refreshCurrentThumbnail, useThumbnail} from './thumbnails';
 import {addScene, deleteScene, duplicateScene, editScene, exportScene, importScene, loadScene, moveScene, pauseScene, renameScene, reorderScene, resumeScene, runFromScene, sceneLabel, setEntryScene, showSceneOnly, startSceneInBackground, stopScene, supportsUnload, switchScene, unloadIdleScenes, unloadScene} from './scenes';
+import {TransitionControls} from './TransitionControls';
 import './scenes.css';
 import {t} from '@/i18n';
 
@@ -728,6 +729,7 @@ const ScenesPanel: React.FC = () => {
 
     return (
         <div className="sc-panel">
+            <TransitionControls />
             <div className="sc-proc">
                 <span className="sc-proc-nums">
                     {t('正在运行 {runningCount} · 线程 {threadCount} · 已卸载 {unloadedCount}', {runningCount, threadCount, unloadedCount})}

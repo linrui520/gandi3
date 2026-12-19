@@ -987,3 +987,32 @@
     padding: 32px 0;
     overflow: auto;
 }
+
+.anim-preset-open {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex: none;
+    gap: 7px;
+    height: 30px;
+    margin: 5px 8px 7px;
+    padding: 0 8px;
+    font: inherit;
+    font-weight: 550;
+    color: var(--g-text);
+    border: 1px solid color-mix(in srgb, var(--g-accent) 40%, var(--g-line));
+    border-radius: calc(6px * var(--g-radius));
+    background: color-mix(in srgb, var(--g-accent) 12%, var(--g-panel));
+    cursor: pointer;
+}
+.anim-preset-open svg { color: var(--g-accent); }
+.anim-preset-open span { margin-left: auto; }
+.anim-preset-open:disabled { opacity: .45; cursor: default; }
+.anim-preset-open:hover:enabled { border-color: var(--g-accent); background: var(--g-hover); }
+@media (prefers-reduced-motion: no-preference) {
+    .anim-preset-open { transition: background calc(150ms * var(--g-motion)), border-color calc(150ms * var(--g-motion)); }
+    .anim-preset-open span { transition: transform calc(160ms * var(--g-motion)); }
+    .anim-preset-open:hover:enabled span { transform: translateY(2px); }
+    .anim-clip-row.is-on .anim-clip-thumb { animation: anim-thumb-in calc(220ms * var(--g-motion)) ease-out; }
+    @keyframes anim-thumb-in { from { opacity: .4; transform: scale(.86); } }
+}

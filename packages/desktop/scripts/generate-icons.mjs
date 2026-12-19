@@ -168,6 +168,23 @@ const encodeIco = pngEntries => {
     return Buffer.concat([header, ...dirs, ...pngEntries.map(e => e.data)]);
 };
 
+// PNG-backed ICNS chunks. Include normal and Retina representations.
+const icnsChunk = (tag, bytes) => {
+    const header = Buffer.alloc(8);
+    header.write(tag, 0, 4, 'ascii');
+    header.writeUInt32BE(bytes.length + 8, 4);
+    return Buffer.concat([header, bytes]);
+};
+const sizes = new Map();
+const chunks = Object.entries({
+    icp4: 16, icp5: 32, icp6: 64, ic07: 128, ic08: 256, ic09: 512,
+    ic11: 32, ic12: 64, ic13: 256, ic14: 512, ic10: 1024
+}).map(([tag, size]) => {
+    if (!sizes.has(size)) sizes.set(size, renderIcon(size));
+    return icnsChunk(tag, sizes.get(size));
+});
+fs.writeFileSync(path.join(iconsDir, 'icon.icns'), icnsChunk('icns', Buffer.concat(chunks)));
+
 const png16 = renderIcon(16);
 const png32 = renderIcon(32);
 const png48 = renderIcon(48);

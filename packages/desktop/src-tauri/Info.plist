@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>录制声音或运行使用麦克风响度的作品时需要麦克风。</string>
+    <key>NSCameraUsageDescription</key>
+    <string>运行使用视频侦测的作品时需要摄像头。</string>
+</dict>
+</plist>

@@ -1,0 +1,49 @@
+{
+  "app": {
+    "windows": [
+      {
+        "label": "launcher",
+        "url": "launcher.html",
+        "title": "Gandi 3 Motion — 项目管理器",
+        "width": 1080,
+        "height": 700,
+        "minWidth": 820,
+        "minHeight": 540,
+        "center": true,
+        "resizable": true,
+        "decorations": true,
+        "shadow": true,
+        "dragDropEnabled": false,
+        "devtools": false,
+        "useHttpsScheme": true
+      }
+    ]
+  },
+  "bundle": {
+    "targets": [
+      "app"
+    ],
+    "icon": [
+      "icons/icon.icns",
+      "icons/icon.png"
+    ],
+    "category": "DeveloperTool",
+    "macOS": {
+      "minimumSystemVersion": "13.0"
+    },
+    "fileAssociations": [
+      {
+        "ext": [
+          "sb3"
+        ],
+        "name": "Gandi 3 Project",
+        "description": "Gandi 3 / Scratch 3 Project",
+        "mimeType": "application/x.scratch.sb3",
+        "role": "Editor",
+        "rank": "Alternate"
+      }
+    ]
+  },
+  "productName": "Gandi 3 Motion",
+  "identifier": "ink.kuke.gandi3.motion"
+}

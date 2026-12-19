@@ -17,6 +17,7 @@ const Skin = require('./Skin');
 const TextBubbleSkin = require('./TextBubbleSkin');
 const CanvasSkin = require('./CanvasSkin');
 const SceneSkin = require('./SceneSkin');
+const SceneTransition = require('./SceneTransition');
 const TextureBudget = require('./TextureBudget');
 const TextureAtlas = require('./TextureAtlas');
 const EffectTransform = require('./EffectTransform');
@@ -882,6 +883,7 @@ class RenderWebGL extends EventEmitter {
         };
 
         /** @type {Array.<snapshotCallback>} */
+        this._sceneTransition = new SceneTransition(gl);
         this._snapshotCallbacks = [];
 
         /** @type {Array<number>} */
@@ -1051,6 +1053,7 @@ class RenderWebGL extends EventEmitter {
     restoreContext () {
         const gl = this._gl;
         if (gl.isContextLost()) return false;
+        this._sceneTransition = new SceneTransition(gl);
         twgl.addExtensionsToContext(gl);
         this._instancingSupported = typeof gl.drawArraysInstanced === 'function' &&
             typeof gl.vertexAttribDivisor === 'function';
@@ -2638,6 +2641,23 @@ class RenderWebGL extends EventEmitter {
     }
 
 
+    beginSceneTransition (config, preview = false) {
+        try {
+            return this._sceneTransition.begin(this, config, preview);
+        } catch (err) {
+            this._sceneTransition.clear();
+            log.warn('Scene transition unavailable', err);
+            return false;
+        }
+    }
+
+    cancelSceneTransition () {
+        if (this._sceneTransition.frame) {
+            this._sceneTransition.clear();
+            this.dirty = true;
+        }
+    }
+
     /**
      * Draw all current drawables and present the frame on the canvas.
      */
@@ -2847,6 +2867,14 @@ class RenderWebGL extends EventEmitter {
             this.dirty = true;
         }
 
+        if (this._sceneTransition.frame) {
+            try {
+                this._sceneTransition.draw(this);
+            } catch (err) {
+                this.cancelSceneTransition();
+                log.warn('Scene transition interrupted', err);
+            }
+        }
         // 没人听（不录屏）就不发：emit 每次都要查一遍监听表
         if (this.listenerCount('CanvasRenderReady') !== 0) this.emit('CanvasRenderReady', gl.canvas);
         if (this._snapshotCallbacks.length > 0) {
